@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm FullStack Develpor <br>I'm Good in RestFull APIs<br>I'm Good in Blade Templets<br>I'm Good in backend using Laravel <br> I'm strong foundation in computer science<br>
+I'm FullStack Developer  <br>I'm Good in RestFull APIs<br>I'm Good in Blade Templets<br>I'm Good in backend using Laravel <br> I'm strong foundation in computer science<br>
 
 
 ## 🌐 Socials:
